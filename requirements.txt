@@ -1,0 +1,8 @@
+fvcore
+timm==0.5.4
+scipy
+einops
+scikit-learn
+matplotlib
+tlt
+yapf==0.30.0
