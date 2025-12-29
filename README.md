@@ -41,25 +41,27 @@ Key characteristics:
 
 ## 📁 Project Structure
 
+```text
 topk-attn-project/
-├── install.sh # Automated installation script
-├── requirements.txt # Python dependencies
-├── README.md # Project documentation
+├── install.sh             # Automated installation script
+├── requirements.txt       # Python dependencies
+├── README.md              # Project documentation
 │
-├── cuda/ # CUDA extension
-│ ├── setup.py # Build configuration
-│ ├── *.cpp # C++ interface source files
-│ ├── *.cu # CUDA kernel implementations
-│ └── *.whl # Optional prebuilt wheels
+├── cuda/                  # CUDA extension
+│   ├── setup.py           # Build configuration
+│   ├── *.cpp              # C++ interface source files
+│   ├── *.cu               # CUDA kernel implementations
+│   └── *.whl              # Optional prebuilt wheels
 │
-├── attn_cuda.py # CUDA-based Top-k attention
-├── attn_native.py # Native PyTorch attention (baseline)
-├── tfnet.py # Vision model backbone (TFNet)
-├── datasets.py # Dataset loading utilities
-├── samplers.py # Custom data samplers
-├── engine.py # Training and evaluation engine
-├── losses.py # Loss function definitions
-├── lr_scheduler.py # Learning rate schedulers
-├── utils.py # Utility functions
-└── main.py # Training entry point
+├── attn_cuda.py           # CUDA-based Top-k attention
+├── attn_native.py         # Native PyTorch attention (baseline)
+├── tfnet.py               # Vision model backbone (TFNet)
+├── datasets.py            # Dataset loading utilities
+├── samplers.py            # Custom data samplers
+├── engine.py              # Training and evaluation engine
+├── losses.py              # Loss function definitions
+├── lr_scheduler.py        # Learning rate schedulers
+├── utils.py               # Utility functions
+└── main.py                # Training entry point
+```
 
